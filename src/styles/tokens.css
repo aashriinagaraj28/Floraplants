@@ -1,0 +1,86 @@
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+/* Section 4A: Dark Mode (Reference 1 visual direction) */
+:root[data-theme='dark'],
+:root {
+  --bg-app: #0d1611;
+  --bg-surface: #14211a;
+  --bg-card: #1d2d23;
+  --bg-card-elevated: #24372b;
+  --bg-input: #17261d;
+  --bg-nav: #132019;
+
+  --text-primary: #f2f7f3;
+  --text-secondary: #b4cab9;
+  --text-muted: #7f9b87;
+
+  --accent-primary: #7ca88b;
+  --accent-primary-hover: #8fb89d;
+  --accent-primary-ink: #0d1611;
+  --accent-secondary: #a8c7b2;
+  --accent-soft: rgba(124, 168, 139, 0.16);
+
+  --border-subtle: rgba(168, 199, 178, 0.14);
+  --border-strong: rgba(168, 199, 178, 0.28);
+
+  --status-success: #79b78e;
+  --status-warning: #d8b26e;
+  --status-danger: #d97b73;
+  --status-info: #7fb2c4;
+
+  --shadow-card: 0 10px 28px rgba(0, 0, 0, 0.28);
+  --shadow-nav: 0 -4px 24px rgba(0, 0, 0, 0.36);
+}
+
+/* Section 4B: Complementary Light Mode */
+:root[data-theme='light'] {
+  --bg-app: #f6faf6;
+  --bg-surface: #ebf2ec;
+  --bg-card: #e0ebe2;
+  --bg-card-elevated: #ffffff;
+  --bg-input: #ffffff;
+  --bg-nav: #e9f1ea;
+
+  --text-primary: #13261b;
+  --text-secondary: #345240;
+  --text-muted: #5a7866;
+
+  --accent-primary: #1f4d33;
+  --accent-primary-hover: #173b27;
+  --accent-primary-ink: #f6faf6;
+  --accent-secondary: #2f6847;
+  --accent-soft: rgba(31, 77, 51, 0.11);
+
+  --border-subtle: rgba(31, 77, 51, 0.13);
+  --border-strong: rgba(31, 77, 51, 0.26);
+
+  --status-success: #246a42;
+  --status-warning: #9e6a15;
+  --status-danger: #b53d35;
+  --status-info: #256478;
+
+  --shadow-card: 0 8px 24px rgba(19, 38, 27, 0.07);
+  --shadow-nav: 0 -4px 20px rgba(19, 38, 27, 0.08);
+}
+
+/* Matched to the supplied Flora screenshots */
+:root { --font-serif: var(--font-sans); }
+:root, :root[data-theme='dark'] {--bg-app:#14240f;--bg-surface:#0f1f0d;--bg-card:#182c14;--bg-card-elevated:#20381a;--bg-input:#1b3016;--bg-nav:#142611;--text-primary:#ffffff;--text-secondary:#dbe6d5;--text-muted:#a9bca2;--accent-primary:#a9d18e;--accent-primary-hover:#badca2;--accent-primary-ink:#10220c;--accent-secondary:#8fdc72;--ring:#8ee67a;}
+:root[data-theme='light'] {--bg-app:#f7f9f1;--bg-surface:#fbfcf7;--bg-card:#f4f7ec;--bg-card-elevated:#e3ecd5;--bg-input:#eef3e5;--bg-nav:#fbfcf7;--text-primary:#112b0c;--text-secondary:#2b4225;--text-muted:#5b6f54;--accent-primary:#1d3d17;--accent-primary-hover:#2a5222;--accent-primary-ink:#ffffff;--accent-secondary:#2f7d28;--ring:#3f9a3c;}
